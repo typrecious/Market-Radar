@@ -1,0 +1,6 @@
+{
+  "name": "AI Live Binary Market Radar",
+  "description": "Futuristic AI-powered live market radar that analyzes market trends, momentum, structure, and volatility to generate 30-minute BUY/SELL signals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
